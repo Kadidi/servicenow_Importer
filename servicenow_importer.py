@@ -48,7 +48,6 @@ from requests.auth import HTTPBasicAuth
 # ----------------------------
 
 
-SN_URL = 'https://nersc.servicenowservices.com/api/now/table/u_jobs_aggregations'
 SN_INSTANCE = 'https://nersc.servicenowservices.com'
 #SN_USER = ''
 #SN_PASS = ''
